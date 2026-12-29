@@ -1,0 +1,6 @@
+* text=auto eol=lf
+game/*/pc_rows.tsv linguist-generated=true
+
+# Keep the original license and unified diff context intact.
+host/core/minimp3/LICENSE whitespace=-blank-at-eof
+*.patch whitespace=-blank-at-eol

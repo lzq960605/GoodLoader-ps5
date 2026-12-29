@@ -1,0 +1,41 @@
+# Build outputs, archives and downloaded dependencies
+/out/
+/release/
+/sdk/
+/sdk-src/
+/ref/
+/mods/
+*.a
+*.asi
+*.bin
+*.dll
+*.dylib
+*.elf
+*.exe
+*.lib
+*.o
+*.obj
+*.pak
+*.so
+*.zip
+*.log
+
+# Local files
+__pycache__/
+.DS_Store
+._*
+.env
+.env.*
+*.key
+*.pem
+
+# Local game data, captures and test recordings
+*.rpf
+*.zscript
+*.png
+*.jpg
+*.jpeg
+*.jxr
+*.ppm
+*.mp4
+*.mov

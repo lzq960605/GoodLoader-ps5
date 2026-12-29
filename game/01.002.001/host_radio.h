@@ -1,0 +1,6 @@
+#pragma once
+#define VP_RADIO_MANAGER 0xE0EC6C0ull
+#define VP_RADIO_ALLOC 0x46B700ull
+#define VP_RADIO_MAKE 0x48CE060ull
+#define VP_RADIO_OF_PLAYER 0x21AF710ull
+#define VP_RADIO_REQUEST 0x1B3A420ull

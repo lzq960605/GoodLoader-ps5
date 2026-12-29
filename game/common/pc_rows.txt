@@ -1,0 +1,31 @@
+# Functions of the PC game whose row in the table somebody looked at, both programs side by side: offset, on or off, the kinds of its arguments where the table cannot tell them, what it is.
+# "on" also lifts the caution about locks, memory and deleting. tools/pcmap.py takes this in; what a player's console finds wrong goes into rows_off.txt there.
+
+# those that tests/mods/good_rows.c calls and compares with the natives over them
+0x5dab190 on       # health of an entity (handle by value), a whole number
+0x5e8f300 on       # stamina of a person (handle by value), a real number
+0x4c20320 on       # is there a pickup with this handle
+0x5e8bec0 on       # how much ammunition of a kind a person has
+0x21451c0 on XHf   # the place so far ahead of a person: a vector back
+0x1b95e00 on       # is a model loaded, by its name
+0x5e52510 on       # name of the script with this number, 0: not running
+0x2104af0 on       # does the gameplay camera show a hint
+0x14b7a0 on        # does the cinematic camera show
+0x208dc00 on       # does the idle camera show
+0x208db80 on       # is the screen faded in
+0x5dad5b0 on       # is the screen fading in
+0x166ae10 off      # "is a model valid": the console's function in that row looks up the model's number instead
+
+# asked for by several mods. Their locks are taken and let go inside, as on the PC
+0x4f97130 on       # memory from the game, on 16 bytes (the lock only when there is none left)
+0x4f95310 on       # sets a parameter of an animation network: network, name, value
+0x350170 on        # handle to the game's object, 0 when it is not of that class
+0x50975b0 on       # the weapon in one of a person's hands: weapon manager, which
+0xb44d50 on        # looks a name up in the big table of inventories
+0x10fbf80 on       # text for a label, by its hash; the second: an empty text instead of nothing
+0x4fb4f10 on iXi   # where a bone is in the world: skeleton, where the vector goes, bone
+0x1bd1f0 on        # puts a text into one of the game's strings
+0x4f66960 on       # index of a file by its name
+
+# calls a function it is given, k (tests/mods/good_rows.c tries it): it only reads the object, which may be the mod's own
+0x4d1a300 on iik   # for the field an object of this kind (+0x48) has, when it is not 0: object, what to hand on, function(what to hand on, the field's address)

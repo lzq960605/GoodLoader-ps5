@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="152" viewBox="0 0 960 152" role="img" aria-labelledby="name">
+  <title id="name">GoodLoader · Source only · GoodFeelings</title>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".24">
+      <stop stop-color="#081328"/>
+      <stop offset=".58" stop-color="#0b234c"/>
+      <stop offset="1" stop-color="#12499e"/>
+    </linearGradient>
+    <linearGradient id="line">
+      <stop stop-color="#489aff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#68ceff" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#68ceff" stop-opacity=".08"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="960" height="152" rx="18"/></clipPath>
+    <path id="wave" d="M398 188C590 188 591 -42 782 -42S958 54 1102 -6"/>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="960" height="152" fill="url(#sky)"/>
+    <g fill="none" stroke="url(#line)" stroke-width="1.25">
+      <use href="#wave"/>
+      <use href="#wave" x="9" y="6"/>
+      <use href="#wave" x="18" y="12"/>
+      <use href="#wave" x="27" y="18"/>
+      <use href="#wave" x="36" y="24"/>
+      <use href="#wave" x="45" y="30"/>
+      <use href="#wave" x="54" y="36"/>
+      <use href="#wave" x="63" y="42"/>
+      <use href="#wave" x="72" y="48"/>
+      <use href="#wave" x="81" y="54"/>
+      <use href="#wave" x="90" y="60"/>
+      <use href="#wave" x="99" y="66"/>
+      <use href="#wave" x="108" y="72"/>
+      <use href="#wave" x="117" y="78"/>
+      <use href="#wave" x="126" y="84"/>
+      <use href="#wave" x="135" y="90"/>
+      <use href="#wave" x="144" y="96"/>
+      <use href="#wave" x="153" y="102"/>
+      <use href="#wave" x="162" y="108"/>
+    </g>
+  </g>
+
+  <svg x="37" y="32" width="118" height="88.08" viewBox="232 307 560 418" fill="white" fill-rule="evenodd">
+    <title>GoodFeelings</title>
+    <path d="M686 316H446Q410 316 386 349L239 542L270 587Q281 605 305 605H377L345 648L384 706L596 427H467Q452 427 443 439L403 492H466L436 531Q430 539 418 539H346Q330 539 341 523L437 395Q446 382 461 382H637Z
+      M551 324H446Q413 324 392 353L250 542L277 583Q286 597 303 597H380Q396 597 385 610L355 648L386 696L389 691L361 648L391 609Q402 592 383 592H303Q289 592 281 580L256 542L396 356Q414 329 446 329H548Z
+      M574 437L535 435H467Q456 435 449 444L418 485H471Q481 485 476 492L442 536Q435 546 419 546H346Q329 546 328 529Q321 551 345 551H420Q437 551 446 539L480 495Q488 481 472 481H427L453 447Q459 439 468 439H535Z"/>
+    <path d="M784 427H641Q622 427 611 441L571 492H734Z
+      M769 435H641Q625 435 617 446L587 485H731Z
+      M761 439H642Q628 439 620 449L596 481H728Z"/>
+    <path d="M701 538H555Q524 538 505 565L392 715H475L551 615Q559 605 570 605H651Z
+      M532 553Q521 557 512 568L407 708H413Z"/>
+  </svg>
+  <text x="179" y="85" fill="#fafcff" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="62" letter-spacing="-2.5">Good<tspan fill="#7ad7ff">Loader</tspan></text>
+  <text x="182" y="117" fill="#b0d7fa" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="21" letter-spacing=".4">goodfeelings.cc</text>
+  <g transform="translate(727 53)">
+    <rect width="187" height="46" rx="23" stroke="#73c9ff" stroke-opacity=".85" fill="#081e44"/>
+    <text x="94" y="29" text-anchor="middle" fill="#c3ebff" font-family="Menlo, Consolas, monospace" font-size="17" font-weight="bold" letter-spacing="2">SOURCE ONLY</text>
+  </g>
+</svg>

@@ -1,0 +1,20 @@
+name: Build GoodLoader
+on: [workflow_dispatch, push]
+permissions: {contents: read}
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: deps
+        run: |
+          sudo apt-get update && sudo apt-get install -y build-essential clang-18 lld-18 llvm-18 unzip zip curl git python3 cmake wget
+          chmod +x dependencies.sh tools/*.sh payload/*.sh port/*/build.sh
+          ./dependencies.sh
+      - name: build
+        run: make -j2
+      - uses: actions/upload-artifact@v4
+        with:
+          name: goodloader-elf
+          path: out/*.elf
+          if-no-files-found: error

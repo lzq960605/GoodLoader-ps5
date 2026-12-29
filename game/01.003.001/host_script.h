@@ -1,0 +1,4 @@
+#pragma once
+#define VP_SCRIPT_ROOTS 183604056ull
+#define VP_SCRIPT_RUN_METHOD 16351312ull
+#define VP_SCRIPT_METHODS 243680488ull

@@ -1,0 +1,5 @@
+#pragma once
+#define VP_THREADS_POOL 0xE8629E0ull
+#define VP_THREADS_COUNT 0xE8629E8ull
+#define VP_THREADS_CALL 0x1E58BB0ull
+#define VP_THREADS_HEAPS 0xAF193F8ull
